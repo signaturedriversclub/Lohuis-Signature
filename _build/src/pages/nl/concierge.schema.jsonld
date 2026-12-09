@@ -83,6 +83,22 @@
             "@type": "Answer",
             "text": "Op elk uur. De telefoon wordt beantwoord door iemand die wakker is en kan handelen, en één persoon beheert uw dossier van begin tot eind."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Werkt u ook als reisconcierge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De concierge volgt het reisschema van het eerste verzoek tot de terugkeer en regelt de vlucht of het vliegtuig, VIP-afhandeling, de auto's, de accommodatie en de tafels, in Nederland en in het buitenland."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Valt lifestylemanagement onder De Concierge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De Concierge kan van maand tot maand worden gehouden in plaats van voor één gelegenheid, met vaste reserveringen, terugkerende gelegenheden en terugkerende gasten in één dossier bij één persoon."
+          }
         }
       ]
     }
