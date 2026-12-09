@@ -82,6 +82,22 @@
             "@type": "Answer",
             "text": "At any hour. The telephone is answered by someone who is awake and able to act, and one person holds your dossier throughout."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work as a travel concierge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The concierge follows the itinerary from the first request to the return, arranging the flight or the aircraft, VIP handling, the cars, the accommodation and the tables, in the Netherlands and abroad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is lifestyle management part of the Concierge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Concierge can be held month to month rather than for a single occasion, with standing reservations, recurring occasions and returning guests kept in one dossier by one person."
+          }
         }
       ]
     }
